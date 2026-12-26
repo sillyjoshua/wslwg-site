@@ -1,0 +1,57 @@
+/* guys did i do a good job at css (coming back after 4 months) also lazy thats why its so simple */
+
+body {
+    background-color: #090909;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 80%;
+  min-height: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #090909;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.title {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 3em;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.2em;
+    color: #ccc;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.download {
+    font-family: 'JetBrains Mono', monospace;
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.download:hover {
+    background-color: #0056b3;
+}
